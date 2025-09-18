@@ -21,7 +21,7 @@ def Secretaria():
     
 
 def exibircursos():
-    print("Escolha seu curso: \n")
+    print("------TABELAS CURSOS-------")
     print("1 - Desenvolvimento de Sistemas")
     print("2 - Finanças")
     print("3 - Administração")
@@ -61,5 +61,5 @@ exibircursos()
 classificacaopornota()
 
 
-git config --global user.email "lanedematos439@gmail.com"
-git config --global user.name "lanedematos439"
+
+
